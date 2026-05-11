@@ -1,0 +1,9 @@
+[project]
+name = "receipt-lens"
+version = "0.1.0"
+description = "Summarize gas used and log counts from transaction receipt JSON."
+requires-python = ">=3.11"
+authors = [{ name = "Louis C." }]
+
+[project.scripts]
+receipt = "receipt.cli:main"
